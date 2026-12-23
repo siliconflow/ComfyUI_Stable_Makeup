@@ -34,7 +34,7 @@ If the module is missing, please open "no need requirements.txt" , pip install o
 3 Need  model 
 ----
 * 模型的下载地址比较杂，所以使用前请下下载，并存放在ComfyUI/models/stable_makeup 文件夹下,The download address for the model is quite miscellaneous, so please download it before use and store it in the ComfyUI/models/table_makeup folder:  
-* download [spiga_300wpublic.pt](https://huggingface.co/aprados/spiga/tree/main)  and  [(pytorch_model.bin  , pytorch_model_1.bin  , pytorch_model_2.bin) ](https://drive.google.com/drive/folders/1397t27GrUyLPnj17qVpKWGwg93EcaFfg)  and    [mobilenet0.25_Final.pth](https://drive.google.com/uc?export=download&id=1G3VsfgiQb16VyFnOwEVDgm2g8-9qN0-9)    or      [resnet50.pth](https://www.dropbox.com/s/8sxkgc9voel6ost/resnet50.pth?dl=1)  
+* download [spiga_300wpublic.pt](https://huggingface.co/aprados/spiga/tree/main)  and  [(pytorch_model.bin  , pytorch_model_1.bin  , pytorch_model_2.bin) ](https://drive.google.com/drive/folders/1397t27GrUyLPnj17qVpKWGwg93EcaFfg)  and    [mobilenet0.25_Final.pth](https://huggingface.co/py-feat/retinaface/resolve/main/mobilenet0.25_Final.pth) (biubug6 Pytorch_Retinaface official weight ~1.8MB; the previous Google-Drive file is a DenseNet classifier checkpoint that does NOT match RetinaFace state_dict)    or      [resnet50.pth](https://www.dropbox.com/s/8sxkgc9voel6ost/resnet50.pth?dl=1)  
      
 ```
 ├── ComfyUI/models/stable_makeup/
